@@ -1,0 +1,16 @@
+# Only publish reviewed files. Add new public paths explicitly.
+*
+!/.gitignore
+!/LICENSE
+!/CITATION.cff
+!/README.md
+!/run.R
+
+!/R/
+!/R/io.R
+!/R/render.R
+
+!/notebooks/
+!/notebooks/01_data_preparation.qmd
+# Regenerate this file from the public samples only.
+!/notebooks/01_data_preparation_results.md

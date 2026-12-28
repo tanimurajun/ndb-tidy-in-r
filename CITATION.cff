@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "このコードを研究に使う場合は、引用または謝辞への記載をご検討ください（任意です）。"
+type: software
+title: "ndb-tidy-in-r"
+authors:
+  - family-names: Tanimura
+    given-names: Jun
+    orcid: "https://orcid.org/0000-0003-4246-0999"
+abstract: "Preparing Japanese NDB claims data for analysis with R and Quarto."
+keywords:
+  - R
+  - Quarto
+  - NDB
+  - claims data
+  - clinical epidemiology
+license: MIT
