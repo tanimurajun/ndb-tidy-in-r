@@ -2,7 +2,7 @@
 
 [![動作確認済み R 4.6.2](https://img.shields.io/badge/R-4.6.2-276DC3?logo=r&logoColor=white)](#必要な環境)
 [![動作確認済み Quarto 1.10.19](https://img.shields.io/badge/Quarto-1.10.19-75AADB?logo=quarto&logoColor=white)](#必要な環境)
-[![License MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-green.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/github/1515682551.svg)](https://doi.org/10.5281/zenodo.25730737)
 
 <!-- Keep these links. Translations will automatically update with the README. -->
@@ -305,6 +305,6 @@ if (!is.null(followup$si)) head(followup$si)
 
 ## ライセンス
 
-このリポジトリのコードと文書は、[MITライセンス](LICENSE)で公開しています。
+このリポジトリのコードと文書は、[BSD-3-Clause ライセンス](LICENSE)で公開しています。[v0.1.0](https://github.com/tanimurajun/ndb-tidy-in-r/blob/v0.1.0/LICENSE) には引き続き MIT ライセンスが適用されます。
 
-厚生労働省の公開データと資料は、MITライセンスの対象外です。表や実行結果は、[公開見本とNDB・介護DB連結ダミー](#1-公開見本で実行する)を著者が整形・集計して作成しました。利用する場合は、[厚生労働省の利用規約](https://www.mhlw.go.jp/chosakuken/index.html)に従ってください。
+厚生労働省の公開データと資料は、このライセンスの対象外です。表や実行結果は、[公開見本とNDB・介護DB連結ダミー](#1-公開見本で実行する)を著者が整形・集計して作成しました。利用する場合は、[厚生労働省の利用規約](https://www.mhlw.go.jp/chosakuken/index.html)に従ってください。

@@ -2,9 +2,8 @@ cff-version: 1.2.0
 message: "このコードを研究に使う場合は、引用または謝辞への記載をご検討ください（任意です）。"
 type: software
 title: "ndb-tidy-in-r"
-version: "0.1.0"
-doi: "10.5281/zenodo.25730738"
-date-released: "2026-12-28"
+doi: "10.5281/zenodo.25730737"
+repository-code: "https://github.com/tanimurajun/ndb-tidy-in-r"
 authors:
   - family-names: Tanimura
     given-names: Jun
@@ -17,4 +16,4 @@ keywords:
   - NDB
   - claims data
   - clinical epidemiology
-license: MIT
+license: BSD-3-Clause
