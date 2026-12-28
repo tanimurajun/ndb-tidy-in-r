@@ -1,5 +1,13 @@
 # NDBレセプトデータの日別ロングフォーマット化
 
+[![動作確認済み R 4.6.2](https://img.shields.io/badge/R-4.6.2-276DC3?logo=r&logoColor=white)](#必要な環境)
+[![動作確認済み Quarto 1.10.19](https://img.shields.io/badge/Quarto-1.10.19-75AADB?logo=quarto&logoColor=white)](#必要な環境)
+[![License MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+[English](https://zdoc.app/en/tanimurajun/ndb-tidy-in-r) · [中文](https://zdoc.app/zh/tanimurajun/ndb-tidy-in-r) · [한국어](https://zdoc.app/ko/tanimurajun/ndb-tidy-in-r) · [Deutsch](https://zdoc.app/de/tanimurajun/ndb-tidy-in-r) · [Español](https://zdoc.app/es/tanimurajun/ndb-tidy-in-r) · [Français](https://zdoc.app/fr/tanimurajun/ndb-tidy-in-r) · [Português](https://zdoc.app/pt/tanimurajun/ndb-tidy-in-r) · [Русский](https://zdoc.app/ru/tanimurajun/ndb-tidy-in-r)
+
+上記のリンクは、リポジトリ公開後に [zdoc](https://zdoc.app/) で翻訳が生成されると利用できます。
+
 NDB は、日本の医療保険レセプトと特定健診・特定保健指導の情報を収載した、国のデータベースです。診療行為や処方の件数、地域差、年次推移、医療費を全国規模で調べるのに適しており、患者ごとの経過も追跡できます。
 
 このリポジトリでは、医科外来・入院とDPCの診療行為を、1行が「ある明細の、ある算定日」を表すロングフォーマットに整えます。各行に患者IDを付けると、同じ患者がいつ、どの診療行為を受けたかを追えます。実装は R + Quarto です。
@@ -35,6 +43,8 @@ NDB は、日本の医療保険レセプトと特定健診・特定保健指導�
 同じ明細を同じ日に複数回算定した場合は1行にまとまり、その日の回数は `daily_count` 列に入ります。患者の追跡には ID5 を使います。
 
 ## 必要な環境
+
+R 4.6.2 と Quarto 1.10.19 で動作を確認しました。
 
 - R
 - Quarto
