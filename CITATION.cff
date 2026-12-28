@@ -3,6 +3,7 @@ message: "このコードを研究に使う場合は、引用または謝辞へ�
 type: software
 title: "ndb-tidy-in-r"
 version: "0.1.1"
+doi: "10.5281/zenodo.25732765"
 date-released: "2026-12-28"
 repository-code: "https://github.com/tanimurajun/ndb-tidy-in-r"
 authors:
